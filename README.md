@@ -1,12 +1,10 @@
-# 🎵 Sepotify
-
-<p align="center">
+<div align="center">
   <img src="assets/logo.svg" width="160" height="160" alt="Sepotify Logo" />
-  <br/>
+  <h1 align="center">Sepotify</h1>
   <b>High-Fidelity, Zero-Delay Music Experience for Android</b>
   <br/>
   <i>Crafted and enhanced by <a href="https://github.com/RMNO21">RMNO21</a></i>
-</p>
+</div>
 
 <p align="center">
   <a href="https://github.com/RMNO21/Sepotify/releases/latest"><img src="https://img.shields.io/github/v/release/RMNO21/Sepotify?style=for-the-badge&color=1DB954&logo=android&logoColor=white" alt="Latest Release" /></a>
@@ -22,22 +20,33 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="assets/screenshot-player.png" alt="Sepotify Player Interface" width="340" />
-</p>
+---
+
+## 🖼️ Screenshots
+
+| Home | Player | Library | Settings |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/screenshot-home.png" alt="Sepotify Home Screen" width="180" /> | <img src="assets/screenshot-player.png" alt="Sepotify Player Interface" width="180" /> | <img src="assets/screenshot-library.png" alt="Sepotify Library View" width="180" /> | <img src="assets/screenshot-settings.png" alt="Sepotify Settings Screen" width="180" /> |
+
+> Note: Update the screenshot file names above to match the images stored in the `assets/` folder before opening a pull request.
 
 ---
 
-## ✨ Key Enhancements in Sepotify
+## ✨ Features & Enhancements
 
-- ⚡ **Zero-Delay Offline Playback**: Downloaded audio files are loaded and played instantly from local storage with 0ms network latency.
-- 📶 **100% Seamless Offline Startup**: The app opens instantly even without an internet connection—no timeouts, no freezing, with persistent local cache of your Library, Playlists, and Home Feed.
-- 📥 **One-Tap Playlist Downloads**: Download entire playlists with a single tap directly from your Library or Playlist view. Downloaded tracks stay organized in their respective playlists.
-- 🏷️ **Smart Offline Badges**: Fully downloaded playlists and tracks display sleek neon emerald status badges.
-- 💾 **Storage Manager**: View exact storage locations, track counts, and disk usage under **Settings > Downloads & Storage**, with 1-click export to `Music/sepotify`.
-- 🎯 **Accurate Track Resolution**: Enhanced audio matching algorithm filters out remaster/radio-edit noise and falls back gracefully so song playback never fails.
-- 🎨 **Neon Emerald Visual Identity**: Custom broken-ring circular soundwave branding with animated splash screen and `github.com/RMNO21` attribution.
-- 💎 **Audiophile Quality Support**: Deezer HiFi (FLAC), Lossless streaming, and high-bitrate YouTube Music audio streams.
+- ⚡ **Zero-Delay Offline Playback**: Downloaded audio files load and play directly from local storage with instant startup and offline access to cached library, playlist, and home feed data.
+- 📥 **One-Tap Downloads & Storage Manager**: Download entire playlists from your Library or Playlist view, spot offline status badges, check storage details under **Settings > Downloads & Storage**, and export tracks to `Music/sepotify`.
+- 💎 **Audiophile Quality & Smart Matching**: Enjoy Deezer HiFi (FLAC), lossless streaming, and high-bitrate YouTube Music streams, backed by matching logic that filters remaster/radio-edit noise and falls back cleanly.
+- 🎵 **Playlists, Lyrics & Playback Controls**: Browse and manage synced playlists, view full-screen real-time lyrics, use radio/autoplay, adjust crossfade and equalizer settings, and import local audio files.
+- 🎨 **Neon Emerald Identity & Localization**: Features custom circular soundwave branding with an animated splash screen and externalized UI strings in `strings.xml` (including French `fr` support).
+
+---
+
+## 🌍 Contributing & Localization
+
+Contributions, issue reports, and translations are welcome. Please review [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
+
+- **Translations**: UI strings are stored in `app/src/main/res/values/strings.xml`, and localized translations live under `app/src/main/res/values-<lang>/strings.xml` (such as `values-fr/strings.xml`).
 
 ---
 
@@ -48,34 +57,24 @@
 - **Android SDK** (API level 34, Build-Tools 34.0.0)
 
 ### Build Commands
-To assemble the debug APK:
+
+Assemble the debug APK:
 ```bash
 ./gradlew assembleDebug
 ```
-The compiled APK will be generated at:
-```
+Output path:
+```text
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-To assemble the release APK:
+Assemble the release APK:
 ```bash
 ./gradlew assembleRelease
 ```
-The compiled APK will be generated at:
-```
+Output path:
+```text
 app/build/outputs/apk/release/app-release.apk
 ```
-
----
-
-## 📱 Features
-
-- 🎵 **Synced Playlists**: Browse, create, and manage your Spotify playlists.
-- 📝 **Live Synced Lyrics**: Real-time synchronized lyrics with full-screen view.
-- 📻 **Smart Autoplay & Radio**: Autoplay similar tracks when your queue ends.
-- 🎧 **Offline Mode**: Play all your downloaded tracks anytime, anywhere without cellular data or Wi-Fi.
-- 🎚️ **Equalizer & Crossfade**: Smooth transition between songs with adjustable duration.
-- 📁 **Local Files Import**: Import and play your local device audio files directly inside the app.
 
 ---
 
@@ -89,7 +88,7 @@ Your support helps more people discover this project and motivates continuous de
 ## 👨‍💻 Credits & Attribution
 
 - **Sepotify Core Enhancement & Maintenance**: [@RMNO21](https://github.com/RMNO21)
-- Built on top of [Meld](https://github.com/), [Neptune](https://github.com/navneet851/spotify-clone-jetpack-compose),  [Spotui](https://github.com/Spotui/Spotui)و [SpotiFLAC](https://github.com/spotbye/SpotiFLAC), and [SimpMusic](https://github.com/maxrave-dev/SimpMusic).
+- Built on top of [Meld](https://github.com/), [Neptune](https://github.com/navneet851/spotify-clone-jetpack-compose), [Spotui](https://github.com/Spotui/Spotui), [SpotiFLAC](https://github.com/spotbye/SpotiFLAC), and [SimpMusic](https://github.com/maxrave-dev/SimpMusic).
 
 ---
 
